@@ -5,9 +5,7 @@ A University Project by **Team DataForge**
 ## Team Members & There Roles
 Diwakar : Frontend & Backend Developer
 Kartik : Frontend Developer
-
 Kurra Sai Vignesh Yadav : UI/UX Designer & Frontend
-
 Ankit Kumar Yadav : Frontend & Project Presenter
 
 
