@@ -5,7 +5,7 @@ A University Project by **Team DataForge**
 ## Team Members & There Roles
 - Diwakar                 : 
 - Kartik                  : 
-- Kurra Sai Vignesh Yadav : 
+- Kurra Sai Vignesh Yadav : Designer & Frontend
 - Ankit Kumar Yadav       : 
 
 ## About the Project
