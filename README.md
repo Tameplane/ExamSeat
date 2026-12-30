@@ -1,6 +1,6 @@
 ## ExamSeat : Automated Exam Timetabling and Seating Planner
 
-A University Project by **Team DataForge** (`Tameplane/ExamSeat`).
+A University Project by **Team DataForge**
 
 ## Team Members
 - Diwakar
