@@ -16,7 +16,7 @@ ExamSeatManager automates exam timetabling, mixed-branch seating plans, and bala
 - **Backend (Planned):** Python (FastAPI), Google OR-Tools, PostgreSQL
 
 ## Current Status
-- **`src/`:** Working React frontend prototype with CSV upload/parsing, seating grid, conflict check, seat lookup, invigilation assignment, and CSV/print export.
+- **`frontend/`:** Working React prototype with CSV upload/parsing, seating grid, conflict check, seat lookup, invigilation assignment, and CSV/print export.
 - **`backend/`:** Placeholder folder structure only (`api/`, `models/`, `schemas/`, `solver/`, `uploads/`) — backend implementation not added yet.
 - **`sample_data/`:** Test CSVs for students, rooms, and invigilators.
 
