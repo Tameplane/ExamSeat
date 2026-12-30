@@ -3,10 +3,10 @@
 A University Project by **Team DataForge**
 
 ## Team Members
-- Diwakar
-- Kartik
-- Kurra Sai Vignesh Yadav
-- Ankit Kumar Yadav
+- Diwakar                 : 
+- Kartik                  : 
+- Kurra Sai Vignesh Yadav : 
+- Ankit Kumar Yadav       : 
 
 ## About the Project
 ExamSeatManager automates exam timetabling, mixed-branch seating plans, and balanced invigilation duty lists from course registrations, room capacities, and staff availability. Staff can edit generated plans and export PDFs/CSVs, while students can look up their assigned seats online.
