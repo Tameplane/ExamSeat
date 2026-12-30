@@ -1,0 +1,8 @@
+RoomID,RoomName,Building,Floor,Rows,SeatsPerRow,TotalCapacity
+LH-101,Lecture Hall 101,Academic Block A,1st Floor,8,6,48
+LH-102,Lecture Hall 102,Academic Block A,1st Floor,8,6,48
+Seminar Hall 1,Seminar Hall 1,Innovation Block C,Ground Floor,8,6,48
+LH-203,Lecture Hall 203,Academic Block B,2nd Floor,10,6,60
+CAD Lab 2,CAD Lab 2,Design Block D,1st Floor,8,5,40
+Auditorium Annex,Auditorium Annex,Main Wing,Ground Floor,12,10,120
+
