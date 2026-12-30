@@ -1,27 +1,24 @@
-# ExamSeatManager
+## ExamSeat : Automated Exam Timetabling and Seating Planner
 
-Automated Exam Timetabling & Seating Planner developed by **Team DataForge**.
+A University Project by **Team DataForge** (`Tameplane/ExamSeat`).
+
+## Team Members
+- Diwakar
+- Kartik
+- Kurra Sai Vignesh Yadav
+- Ankit Kumar Yadav
 
 ## About the Project
-ExamSeatManager helps colleges plan exam hall seating, avoid same-branch students sitting adjacently, assign invigilators evenly across rooms, and export seating sheets.
+ExamSeatManager automates exam timetabling, mixed-branch seating plans, and balanced invigilation duty lists from course registrations, room capacities, and staff availability. Staff can edit generated plans and export PDFs/CSVs, while students can look up their assigned seats online.
+
+## Tech Stack
+- **Frontend:** React (Vite)
+- **Backend (Planned):** Python (FastAPI), Google OR-Tools, PostgreSQL
 
 ## Current Status
-- **Frontend (`src/`):** Working React (Vite) prototype with CSV upload/parsing, live seating matrix, conflict checking, student seat lookup, invigilation assignment, and CSV/print export.
-- **Backend (`backend/`):** Placeholder folder structure only (implementation not added yet).
-- **Sample CSVs (`sample_data/`):** Ready-to-use test files for students, rooms, and invigilators.
-
-## Folder Structure
-```text
-ExamSeat/
-├── src/                # React frontend prototype
-├── sample_data/        # Test CSV files
-└── backend/            # Planned backend structure (empty placeholders)
-    ├── controllers/
-    ├── models/
-    ├── routes/
-    ├── services/
-    └── uploads/
-```
+- **`src/`:** Working React frontend prototype with CSV upload/parsing, seating grid, conflict check, seat lookup, invigilation assignment, and CSV/print export.
+- **`backend/`:** Placeholder folder structure only (`api/`, `models/`, `schemas/`, `solver/`, `uploads/`) — backend implementation not added yet.
+- **`sample_data/`:** Test CSVs for students, rooms, and invigilators.
 
 ## Run Locally
 ```bash
@@ -31,3 +28,4 @@ npm run dev
 
 ---
 Designed and Developed by **Team DataForge**
+
