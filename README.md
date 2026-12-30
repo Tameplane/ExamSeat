@@ -2,12 +2,8 @@
 
 A University Project by **Team DataForge**
 
-## Team Members & There Roles
-Diwakar : Frontend & Backend Developer
-Kartik : Frontend Developer
-Kurra Sai Vignesh Yadav : UI/UX Designer & Frontend
-Ankit Kumar Yadav : Frontend & Project Presenter
-
+## Team Members 
+Diwakar | Kartik | Kurra Sai Vignesh Yadav | Ankit Kumar Yadav
 
 ## About the Project
 ExamSeatManager automates exam timetabling, mixed-branch seating plans, and balanced invigilation duty lists from course registrations, room capacities, and staff availability. Staff can edit generated plans and export PDFs/CSVs, while students can look up their assigned seats online.
