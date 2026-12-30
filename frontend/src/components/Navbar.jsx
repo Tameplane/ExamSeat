@@ -105,7 +105,7 @@ export default function Navbar({
             </div>
             <div>
               <div className="brand-title">
-                ExamSeat<span>Manager</span>
+                Exam<span>Seat</span>
               </div>
               <div className="brand-subtitle">Timetabling &amp; Seating Planner</div>
             </div>

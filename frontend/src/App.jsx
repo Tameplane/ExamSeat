@@ -455,7 +455,7 @@ export default function App() {
       </main>
 
       <footer className="app-footer">
-        ExamSeatManager v1.0 &bull; Designed and Developed by <strong>Team DataForge</strong>
+        ExamSeat v1.0 &bull; Designed and Developed by <strong>Team DataForge</strong>
       </footer>
 
       <LookupModal
