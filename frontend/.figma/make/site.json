@@ -1,5 +1,7 @@
 {
-  "description": "Explore a playful interactive demo where a button magnetically attracts nearby elements, showcasing engaging motion effects for designers and developers.",
+  "title": "ExamSeat — Exam Timetabling & Seating Planner",
+  "description": "ExamSeat is a Figma-designed frontend prototype for exam timetabling, seating allocation, student seat lookup, invigilation duties, and report exports.",
+  "language": "en",
   "robots": {
     "index": false
   },
